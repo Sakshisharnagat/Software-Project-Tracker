@@ -1,0 +1,21 @@
+{
+  "projects": [
+    {
+      "id": 1786881436192,
+      "name": "E-Commerce Management System",
+      "description": "Online platform for managing products, customers and orders.",
+      "client": "ABC Technologies",
+      "startDate": "2026-08-16",
+      "endDate": "2026-08-22",
+      "teamSize": 4,
+      "manager": "Sakshi",
+      "estimatedHours": 100,
+      "actualHours": 180,
+      "estimatedCost": 40000,
+      "actualCost": 42000,
+      "status": "In Progress",
+      "createdAt": "2026-08-16T11:57:16.192Z"
+    }
+  ],
+  "tasks": []
+}
